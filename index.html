@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="Portfolio of Gudivada Akash — cybersecurity, SOC analysis, Python development and machine learning projects.">
+<title>Gudivada Akash | Cybersecurity & Software Portfolio</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#111c2e;--panel2:#142238;--text:#e8eef8;--muted:#9badc4;--line:#263750;--accent:#63d6c5;--blue:#82b4ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 20% 0%,#12253a 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:1080px;margin:auto;padding:0 24px}
+header{padding:70px 0 48px;border-bottom:1px solid var(--line)}.eyebrow{color:var(--accent);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(2.4rem,6vw,4.5rem);line-height:1.04;letter-spacing:-.05em;margin:14px 0}.lead{font-size:1.15rem;color:#c3d0e2;max-width:760px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;padding:10px 16px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--text);font-weight:650}.btn.primary{background:var(--accent);color:#09201f;border-color:var(--accent)}
+section{padding:42px 0;border-bottom:1px solid var(--line)}h2{font-size:1.55rem;letter-spacing:-.025em;margin:0 0 10px}.section-note{color:var(--muted);margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.card{background:linear-gradient(145deg,var(--panel),#0f1929);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}.card h3{margin:0 0 8px;font-size:1.1rem}.card p{color:#b9c7d9;margin:0 0 14px}.meta{font-size:.86rem;color:var(--muted)}.tag{display:inline-block;border:1px solid #2d4961;border-radius:999px;padding:3px 9px;margin:8px 5px 0 0;color:#b8d6e8;font-size:.78rem}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.skill h3{font-size:.98rem;margin:0 0 5px}.skill p{margin:0;color:#bdcadd}
+footer{padding:30px 0 55px;color:var(--muted);font-size:.9rem}
+@media(max-width:700px){header{padding-top:50px}.grid,.skills{grid-template-columns:1fr}.wrap{padding:0 18px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">Portfolio · Bengaluru, India</div>
+<h1>Gudivada Akash</h1>
+<p class="lead"><strong>Cybersecurity / SOC Analyst aspirant</strong> building practical blue-team tools, network visibility utilities, privacy-focused desktop software and machine-learning prototypes. Electronics & Computer Engineering graduate from Amrita School of Engineering, Bengaluru.</p>
+<div class="actions">
+<a class="btn primary" href="resume.md">View resume</a>
+<a class="btn" href="https://github.com/gudivadaakash">GitHub profile</a>
+<a class="btn" href="https://www.linkedin.com/in/akash-gudivada">LinkedIn</a>
+<a class="btn" href="mailto:gudivadaakash111@gmail.com">Email</a>
+</div>
+</div></header>
+<main class="wrap">
+<section><h2>About</h2><p class="section-note">My current focus is entry-level cybersecurity and SOC operations. I like converting security concepts into explainable tools: parsing alerts, extracting indicators, inspecting network telemetry and documenting investigation workflows. Project descriptions below reflect personal repositories and prototypes.</p></section>
+<section><h2>Cybersecurity projects</h2><p class="section-note">Blue-team analysis, alert triage and network visibility.</p>
+<div class="grid">
+<article class="card"><h3><a href="https://github.com/gudivadaakash/netsentinel-network-threat-detection">NetSentinel — Network Threat Detection</a></h3><p>Python desktop and CLI workspace for offline PCAP analysis and optional time-limited live capture on an authorized interface. Includes heuristic indicators for SYN bursts, repeated connection attempts, connection fan-out and DNS query bursts, with CSV, JSON and Markdown reporting.</p><div class="meta">Python · Scapy · PySide6</div><span class="tag">PCAP analysis</span><span class="tag">Heuristic detections</span><span class="tag">Unit tests</span></article>
+<article class="card"><h3><a href="https://github.com/gudivadaakash/wazuh-soc-triage-lab">Wazuh SOC Triage Toolkit</a></h3><p>Read-only triage utility for Wazuh JSON/JSONL alerts. Assigns transparent initial priority, extracts IPs/domains/hashes, maps selected patterns to MITRE ATT&CK and generates CSV plus Markdown investigation outputs.</p><div class="meta">Python · JSON · CSV · MITRE ATT&CK</div><span class="tag">Alert triage</span><span class="tag">IOC extraction</span><span class="tag">Reporting</span></article>
+<article class="card"><h3><a href="https://github.com/gudivadaakash/phishing-to-c2-soc-pipeline">Phishing-to-C2 Detection & SOAR Pipeline</a></h3><p>Simulated intrusion-detection workflow using sample Sysmon telemetry, Splunk SPL searches, Sigma rules and MITRE ATT&CK mappings. Includes a Python triage playbook for indicator extraction, optional threat-intelligence enrichment, severity scoring and incident documentation.</p><div class="meta">Python · Splunk SPL · Sigma · Sysmon</div><span class="tag">Detection engineering</span><span class="tag">SOAR workflow</span><span class="tag">Incident report</span></article>
+<article class="card"><h3><a href="https://github.com/gudivadaakash/portscope-network-monitor">PortScope — Network Monitor</a></h3><p>Authorized TCP connect scanner and repeated port-state monitor. Uses loopback by default, requires explicit acknowledgement for remote targets, and exports scan results as CSV and JSON.</p><div class="meta">Python · TCP sockets</div><span class="tag">Network visibility</span><span class="tag">Authorized lab use</span></article>
+</div></section>
+<section><h2>Software & applied projects</h2><p class="section-note">Independent desktop software and research prototypes. CHAMKI and CHIMTU are separate browser projects.</p>
+<div class="grid">
+<article class="card"><h3><a href="https://github.com/gudivadaakash/chamki-browser">CHAMKI — Privacy-focused Browser</a></h3><p>Early-stage Chromium/Electron desktop browser prototype exploring tracker blocking, cookie minimization, HTTPS-first navigation, encrypted local settings and security telemetry.</p><div class="meta">Electron · TypeScript · SQLite</div><span class="tag">Browser security</span><span class="tag">Prototype</span></article>
+<article class="card"><h3><a href="https://github.com/gudivadaakash/chimtu-browser">CHIMTU — Desktop Browser</a></h3><p>A separate Electron browser project with tab management, privacy controls, download monitoring and a Windows packaging workflow.</p><div class="meta">Electron · TypeScript</div><span class="tag">Desktop application</span><span class="tag">Independent project</span></article>
+<article class="card"><h3><a href="https://github.com/gudivadaakash/Ellma-emergency-Brain-Prototype">Ellma — Offline Emergency Brain</a></h3><p>Offline-first emergency guidance prototype combining deterministic red-flag triage, retrieval over curated guidance cards and optional local-LLM assistance, with a cards-first fallback.</p><div class="meta">Python · Retrieval · Local LLM integration</div><span class="tag">Offline-first</span><span class="tag">Safety-oriented design</span></article>
+<article class="card"><h3><a href="https://github.com/gudivadaakash/ecg-deep-learning">ECG Deep Learning</a></h3><p>Research notebook repository exploring machine-learning and deep-learning approaches to ECG signal classification.</p><div class="meta">Python · Machine learning · Deep learning</div><span class="tag">Research</span><span class="tag">Signal classification</span></article>
+</div></section>
+<section><h2>Technical skills</h2><div class="skills">
+<div class="skill"><h3>Cybersecurity</h3><p>PCAP analysis, network visibility, alert triage, IOC extraction, detection-rule concepts, MITRE ATT&CK mapping, incident documentation.</p></div>
+<div class="skill"><h3>Tools & technologies</h3><p>Python, Scapy, Wazuh alert data, Splunk SPL and Sigma in project work, Git, GitHub.</p></div>
+<div class="skill"><h3>Development</h3><p>Electron, TypeScript, JavaScript, PySide6, SQL.</p></div>
+<div class="skill"><h3>Machine learning</h3><p>Scikit-learn, TensorFlow/Keras, CNNs, Random Forest, SVM, XGBoost.</p></div>
+</div></section>
+<section><h2>Education</h2><p><strong>B.Tech — Electronics and Computer Engineering</strong><br>Amrita School of Engineering, Bengaluru · 2020–2024</p></section>
+</main>
+<footer><div class="wrap">© Gudivada Akash · <a href="mailto:gudivadaakash111@gmail.com">Contact</a> · Project work is presented as personal projects and prototypes, not production deployment or professional SOC employment.</div></footer>
+</body></html>

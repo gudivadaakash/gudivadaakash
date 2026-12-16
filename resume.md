@@ -50,7 +50,7 @@ Ellma — offline emergency guidance prototype using deterministic triage, retri
 ECG Deep Learning — benchmarking ML and deep-learning approaches for ECG signal classification: https://github.com/gudivadaakash/ecg-deep-learning
 
 EXPERIENCE
-Customer Service Associate — Alorica (Credit One process) | 2026
+Customer Support — Alorica (Credit One process) | 2026
 - Handled cardholder servicing requests including payment processing, address updates, lost-card reports, and declined-transaction queries; followed account-verification and security procedures when handling sensitive customer information.
 
 EDUCATION

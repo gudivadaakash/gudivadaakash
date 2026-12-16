@@ -49,6 +49,10 @@ CHIMTU — separate desktop browser project (Electron, TypeScript): https://gith
 Ellma — offline emergency guidance prototype using deterministic triage, retrieval over vetted cards, and optional local LLM: https://github.com/gudivadaakash/Ellma-emergency-Brain-Prototype
 ECG Deep Learning — benchmarking ML and deep-learning approaches for ECG signal classification: https://github.com/gudivadaakash/ecg-deep-learning
 
+EXPERIENCE
+Customer Service Associate — Alorica (Credit One process) | 2026
+- Handled cardholder servicing requests including payment processing, address updates, lost-card reports, and declined-transaction queries; followed account-verification and security procedures when handling sensitive customer information.
+
 EDUCATION
 B.Tech — Electronics and Computer Engineering
 Amrita School of Engineering, Bengaluru | 2020–2024

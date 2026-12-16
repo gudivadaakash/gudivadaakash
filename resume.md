@@ -59,5 +59,3 @@ Amrita School of Engineering, Bengaluru | 2020–2024
 
 CAREER INTEREST
 Entry-level SOC Analyst | Security Operations | Blue-Team Security | Junior Cybersecurity Analyst
-
-Note: Project-based skills are described as hands-on project experience, not professional production experience.

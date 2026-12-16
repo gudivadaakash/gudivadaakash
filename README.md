@@ -5,7 +5,7 @@ Electronics & Computer Engineering graduate from Amrita School of Engineering, B
 
 I build practical blue-team tools and security-focused software: network traffic analysis, SOC alert triage, IOC extraction, detection engineering prototypes, and desktop applications.
 
-[Portfolio](https://gudivadaakash.github.io/) · [LinkedIn](https://www.linkedin.com/in/akash-gudivada) · [Email](mailto:gudivadaakash111@gmail.com)
+[Portfolio](https://gudivadaakash.github.io/) · [Resume](https://gudivadaakash.github.io/resume.html) · [LinkedIn](https://www.linkedin.com/in/akash-gudivada) · [Email](mailto:gudivadaakash111@gmail.com)
 
 ## Core skills
 

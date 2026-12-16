@@ -1,48 +1,39 @@
 # Hi, I'm Akash 👋
 
-Recent graduate in **Electronics & Computer Engineering** from **Amrita School of Engineering, Bengaluru**.
-I build practical software and machine learning projects that solve real problems.
+**Entry-Level Cybersecurity / SOC Analyst | Python Developer**  
+Electronics & Computer Engineering graduate from Amrita School of Engineering, Bengaluru.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-0A7B83?style=flat)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning%20(CNNs)-5B3E96?style=flat)
+I build practical blue-team tools and security-focused software: network traffic analysis, SOC alert triage, IOC extraction, detection engineering prototypes, and desktop applications.
 
----
+[Portfolio](https://gudivadaakash.github.io/) · [LinkedIn](https://www.linkedin.com/in/akash-gudivada) · [Email](mailto:gudivadaakash111@gmail.com)
 
-## 🛠️ Selected projects
+## Core skills
 
-### 🔬 ECG Deep Learning
-Benchmarking classical machine learning and CNN models for cardiac signal classification.
-<!-- TODO: add the repo link here, e.g. [View repo](https://github.com/YOUR-USERNAME/REPO-NAME) -->
+- **Security:** PCAP analysis, network visibility, alert triage, IOC extraction, MITRE ATT&CK mapping, incident documentation
+- **Tools:** Python, Scapy, Wazuh alert data, Splunk SPL (project-based), Sigma, Git/GitHub
+- **Development:** Electron, TypeScript, JavaScript, PySide6, SQL
+- **ML:** Scikit-learn, TensorFlow/Keras, CNNs, Random Forest
 
-### 🗓️ Timetable Allocation System
-An automatic, conflict-free class scheduler: algorithm plus UI. No more two classes in one room at the same time.
-<!-- TODO: add the repo link here -->
+## Featured projects
 
-### 🧠 Ellma: offline survival AI *(early version, v0.1)*
-A survival "emergency brain" for places with no network. It combines vetted first-aid and survival cards, instant triage for life-threatening situations, and an optional local LLM. It never leaves you without a next step.
-<!-- TODO: add the repo link here, e.g. [View repo](https://github.com/YOUR-USERNAME/ellma) -->
+| Project | What it demonstrates |
+|---|---|
+| [NetSentinel](https://github.com/gudivadaakash/netsentinel-network-threat-detection) | PCAP/live traffic analysis, heuristic network detections, desktop SOC workspace, reports |
+| [Wazuh SOC Triage Toolkit](https://github.com/gudivadaakash/wazuh-soc-triage-lab) | Alert prioritization, IOC extraction, ATT&CK mapping, incident reporting |
+| [Phishing-to-C2 Pipeline](https://github.com/gudivadaakash/phishing-to-c2-soc-pipeline) | Splunk SPL, Sigma detections, Sysmon telemetry, Python triage workflow |
+| [PortScope](https://github.com/gudivadaakash/portscope-network-monitor) | Authorized TCP port monitoring and reporting |
+| [CHAMKI](https://github.com/gudivadaakash/chamki-browser) | Privacy-focused Electron browser prototype |
+| [CHIMTU](https://github.com/gudivadaakash/chimtu-browser) | Separate Electron desktop browser project |
+| [Ellma](https://github.com/gudivadaakash/Ellma-emergency-Brain-Prototype) | Offline-first guidance, deterministic triage, retrieval, optional local LLM |
+| [ECG Deep Learning](https://github.com/gudivadaakash/ecg-deep-learning) | ECG signal classification research project |
 
----
+## Education
+**B.Tech, Electronics and Computer Engineering** — Amrita School of Engineering, Bengaluru (2020–2024)
 
-## 🚧 Currently building: browsers
-
-I'm also working on **browsers**. They're **completely different from each other**, each has **just a few features so far**, and **none of them are finished yet**. Think "it works, mostly, and the paint is still wet." 🏗️
-
-Expect rough edges, missing features and the occasional mystery bug while I build them.
-
-<!-- When you're ready, list each browser here, for example:
-- **Browser name**: what makes it different · 🚧 in progress
--->
+## Contact
+- Email: gudivadaakash111@gmail.com
+- LinkedIn: [akash-gudivada](https://www.linkedin.com/in/akash-gudivada)
+- GitHub: [@gudivadaakash](https://github.com/gudivadaakash)
 
 ---
-
-## 📬 Contact
-
-- 💼 LinkedIn: [linkedin.com/in/akash-gudivada](https://www.linkedin.com/in/akash-gudivada)
-- ✉️ Email: [gudivadaakash111@gmail.com](mailto:gudivadaakash111@gmail.com)
-
-Feedback, issues and ideas on any of my projects are always welcome. 🙌
+*Personal projects and prototypes. Project-based technology exposure is not represented as professional production experience.*
